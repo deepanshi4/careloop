@@ -2,8 +2,8 @@
 
 A healthcare web app that connects local doctors with their patients. Patients keep medical records, fill a daily health check-in, see weekly and monthly analytics, message their doctor and request appointments. Doctors see a patient's data only after accepting that patient's access request.
 
-**Live demo:** https://YOUR-USERNAME.github.io/careloop/
-**Run the full-stack version:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/careloop/blob/main/CareLoop_FullStack_Colab.ipynb)
+**Live demo:** https://deepanshi4.github.io/careloop/
+**Run the full-stack version:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/deepanshi4/careloop/blob/main/CareLoop_FullStack_Colab.ipynb)
 
 Demo accounts (password `demo1234`): patient `ravi@careloop.demo`, doctor `asha@careloop.demo`.
 
